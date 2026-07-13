@@ -1,0 +1,28 @@
+Slash coverage check: /fast-reading in required files
+SKILL.md:3:description: Persistent reading mode that formats assistant prose for fast reading, bionic reading, and fast font style output, making responses easier to skim. Use when the user asks for reading mode, fast-reading mode, bionic text, bold word prefixes, easier scanning, or invokes /fast-reading.
+SKILL.md:18:`/fast-reading` starts the same persistent mode as the natural-language triggers above.
+README.md:15:- User install: `~/.config/opencode/skills/fast-reading/`
+README.md:16:- Project-local install: a project skill directory used by your OpenCode setup, such as `.opencode/skills/fast-reading/`
+README.md:24:- `/fast-reading`
+README.md:32:`/fast-reading` starts the same persistent mode as the phrase-based triggers.
+examples/golden.md:10:User: /fast-reading
+examples/golden.md:16:User: /fast-reading
+examples/golden.md:182:Read [fast reading docs](https://example.com/fast-reading) today.
+examples/golden.md:188:**Re**ad [**fa**st **rea**ding **do**cs](https://example.com/fast-reading) **to**day.
+scripts/validate.sh:28:require_grep 'invokes /fast-reading' 'SKILL.md' 'slash invocation trigger'
+scripts/validate.sh:41:require_grep '/fast-reading' 'README.md' 'slash invocation instructions'
+scripts/validate.sh:47:require_grep '/fast-reading' 'examples/golden.md' 'slash invocation golden example'
+scripts/validate.sh:56:require_grep '\]\(https://example.com/fast-reading\)' 'examples/golden.md' 'Markdown link URL preservation coverage'
+
+No slash metadata check: SKILL.md README.md
+PASS: no slash metadata found
+
+40% algorithm coverage check
+SKILL.md:24:For each eligible word with more than 2 alphabetic characters, bold the first 40% of alphabetic characters, rounded up, with a minimum of 1 bold character.
+SKILL.md:46:Treat each alphabetic segment as its own unit. Numbers and symbols do not count toward the 40% calculation.
+README.md:51:2. Bold the first 40% of alphabetic characters, rounded up.
+examples/golden.md:3:These examples are deterministic input and output pairs for the `fast-reading` skill. They use the rule from `SKILL.md`: for eligible words with more than 2 alphabetic characters, bold the first 40% of alphabetic characters, rounded up, while preserving punctuation and whitespace.
+scripts/validate.sh:30:require_grep '40%' 'SKILL.md' '40% algorithm rule'
+scripts/validate.sh:44:require_grep '40%' 'README.md' '40% rule'
+
+SUCCESS: slash coverage, metadata exclusion, and 40% checks passed

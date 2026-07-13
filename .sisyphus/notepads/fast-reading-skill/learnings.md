@@ -36,3 +36,7 @@
 
 ## 2026-07-13 Task: slash invocation docs
 - Documented slash invocation by adding `invokes /fast-reading` to the skill description and body/README text, matching the caveman convention without adding `slash:` frontmatter.
+
+## Task 3 slash validation - 2026-07-13
+- Final validation passed via `bash scripts/validate.sh`; evidence saved to `.sisyphus/evidence/task-3-slash-validation.txt`.
+- Slash invocation coverage, no `slash:` metadata, and 40% algorithm checks passed; evidence saved to `.sisyphus/evidence/task-3-slash-coverage.txt`.
