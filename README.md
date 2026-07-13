@@ -8,14 +8,28 @@ The skill keeps meaning, tone, order, and technical accuracy unchanged. It only 
 
 ## Quick Start and Install
 
-Install the skill by placing this directory where your OpenCode setup loads skills.
+Install the skill by placing this directory where your AI agent loads skills, rules, commands, or reusable prompt instructions.
 
 Common targets:
 
 - User install: `~/.config/opencode/skills/fast-reading/`
 - Project-local install: a project skill directory used by your OpenCode setup, such as `.opencode/skills/fast-reading/`
+- Other AI agents: copy the contents of `SKILL.md` into the agent's custom instruction, system prompt, rule file, memory, or skill/plugin format.
 
-The installed directory should include `SKILL.md`. Keep this README and `examples/golden.md` with it if you want local documentation and deterministic examples.
+The installed directory or prompt bundle should include `SKILL.md`. Keep this README and `examples/golden.md` with it if you want local documentation and deterministic examples.
+
+## Compatibility with AI Agents
+
+This skill is agent-agnostic. It does not require OpenCode-specific tools, MCP servers, runtime code, dependencies, or a browser extension. Any assistant can use it by reading `SKILL.md` and applying the formatting rules to normal prose responses.
+
+Agent support levels:
+
+- **Skill-aware agents**: install the directory in the agent's skill/plugin location.
+- **Rule-file agents**: paste `SKILL.md` into the agent's rule file or instruction directory.
+- **Prompt-only agents**: paste `SKILL.md` into the system prompt or custom instructions.
+- **Agents without persistent state**: apply the formatting to the current response and ask the user to repeat the request when they want it again.
+
+If an agent does not understand YAML frontmatter, slash commands, or persistent skill state, it can ignore the metadata and follow the plain-language instructions in `SKILL.md`.
 
 ## Invocation
 
@@ -29,7 +43,7 @@ Ask for any of these phrases to start the mode:
 - `reading mode`
 - `fast-reading mode`
 
-`/fast-reading` starts the same persistent mode as the phrase-based triggers.
+`/fast-reading` starts the same persistent mode as the phrase-based triggers when the host agent supports slash commands. In agents without slash command support, treat `/fast-reading` as plain text that requests fast-reading mode.
 
 Once invoked, the mode persists across later assistant prose responses until stopped.
 

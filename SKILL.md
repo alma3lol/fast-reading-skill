@@ -1,6 +1,6 @@
 ---
 name: fast-reading
-description: Persistent reading mode that formats assistant prose for fast reading, bionic reading, and fast font style output, making responses easier to skim. Use when the user asks for reading mode, fast-reading mode, bionic text, bold word prefixes, easier scanning, or invokes /fast-reading.
+description: Agent-agnostic persistent reading mode that formats assistant prose for fast reading, bionic reading, and fast font style output, making responses easier to skim. Use when the user asks for reading mode, fast-reading mode, bionic text, bold word prefixes, easier scanning, or invokes /fast-reading.
 ---
 
 # Fast Reading Skill
@@ -11,11 +11,19 @@ Format normal assistant prose with Markdown-bold word prefixes so the response i
 
 The goal is readability. Keep meaning, tone, ordering, and technical accuracy unchanged.
 
+## Agent Compatibility
+
+These instructions are agent-agnostic. Any AI assistant, coding agent, chat agent, or custom system prompt can use this skill by loading the instructions in this file and applying the behavior to its own prose responses.
+
+If an agent does not support skill frontmatter, slash commands, or persistent tool state, ignore the metadata block and treat the sections below as plain operating instructions. Natural-language triggers such as `fast reading`, `bionic reading`, and `reading mode` still activate the behavior.
+
+If an agent cannot persist state across turns, apply the formatting for the current response and ask the user to repeat the request when they want the mode again.
+
 ## Persistence
 
 Once invoked, this skill stays active for every assistant prose response until the user says `stop fast-reading`, `normal mode`, or an equivalent request to stop the formatting.
 
-`/fast-reading` starts the same persistent mode as the natural-language triggers above.
+`/fast-reading` starts the same persistent mode as the natural-language triggers above when the host agent supports slash commands. In agents without slash command support, treat `/fast-reading` as a normal user request to start fast-reading mode.
 
 Do not drift back to normal prose across later turns. If the user asks a new question while this skill is active, keep applying the same formatting to eligible prose.
 
