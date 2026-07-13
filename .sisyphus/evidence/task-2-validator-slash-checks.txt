@@ -1,0 +1,6 @@
+28:require_grep 'invokes /fast-reading' 'SKILL.md' 'slash invocation trigger'
+41:require_grep '/fast-reading' 'README.md' 'slash invocation instructions'
+47:require_grep '/fast-reading' 'examples/golden.md' 'slash invocation golden example'
+56:require_grep '\]\(https://example.com/fast-reading\)' 'examples/golden.md' 'Markdown link URL preservation coverage'
+28:require_grep 'invokes /fast-reading' 'SKILL.md' 'slash invocation trigger'
+PASS: validator enforces slash coverage
