@@ -21,12 +21,15 @@ The installed directory should include `SKILL.md`. Keep this README and `example
 
 Ask for any of these phrases to start the mode:
 
+- `/fast-reading`
 - `fast reading`
 - `bionic reading`
 - `fast font`
 - `easier to skim`
 - `reading mode`
 - `fast-reading mode`
+
+`/fast-reading` starts the same persistent mode as the phrase-based triggers.
 
 Once invoked, the mode persists across later assistant prose responses until stopped.
 

@@ -2,6 +2,20 @@
 
 These examples are deterministic input and output pairs for the `fast-reading` skill. They use the rule from `SKILL.md`: for eligible words with more than 2 alphabetic characters, bold the first 40% of alphabetic characters, rounded up, while preserving punctuation and whitespace.
 
+## Slash Activation
+
+Input:
+
+```text
+User: /fast-reading
+```
+
+Output:
+
+```text
+User: /fast-reading
+```
+
 ## Normal Sentence
 
 Input:

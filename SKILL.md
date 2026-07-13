@@ -1,6 +1,6 @@
 ---
 name: fast-reading
-description: Persistent reading mode that formats assistant prose for fast reading, bionic reading, and fast font style output, making responses easier to skim. Use when the user asks for reading mode, fast-reading mode, bionic text, bold word prefixes, or easier scanning.
+description: Persistent reading mode that formats assistant prose for fast reading, bionic reading, and fast font style output, making responses easier to skim. Use when the user asks for reading mode, fast-reading mode, bionic text, bold word prefixes, easier scanning, or invokes /fast-reading.
 ---
 
 # Fast Reading Skill
@@ -14,6 +14,8 @@ The goal is readability. Keep meaning, tone, ordering, and technical accuracy un
 ## Persistence
 
 Once invoked, this skill stays active for every assistant prose response until the user says `stop fast-reading`, `normal mode`, or an equivalent request to stop the formatting.
+
+`/fast-reading` starts the same persistent mode as the natural-language triggers above.
 
 Do not drift back to normal prose across later turns. If the user asks a new question while this skill is active, keep applying the same formatting to eligible prose.
 

@@ -33,3 +33,6 @@
 - F3 Real Manual QA verdict: APPROVE.
 - F4 Scope Fidelity Check verdict: APPROVE.
 - Final validator output remained `PASS: fast-reading skill validation passed`.
+
+## 2026-07-13 Task: slash invocation docs
+- Documented slash invocation by adding `invokes /fast-reading` to the skill description and body/README text, matching the caveman convention without adding `slash:` frontmatter.
