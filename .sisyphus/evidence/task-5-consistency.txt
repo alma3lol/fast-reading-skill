@@ -1,0 +1,1 @@
+PASS: fast-reading and stop fast-reading present in SKILL.md and README.md

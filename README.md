@@ -122,6 +122,6 @@ If a response mixes normal prose with copy-sensitive content, transform only the
 
 ## Limitations and Scope Boundaries
 
-This skill changes assistant response formatting only. It is not a browser extension, web UI, font file, font-rendering system, CLI transformer, dependency, or alternate algorithm.
+This skill changes assistant response formatting only. It provides no browser extension, web UI, font file, font-rendering system, CLI transformer, dependency, or alternate algorithm.
 
 The output is an opt-in reading aid. It does not guarantee faster reading, better comprehension, or visual accessibility for every reader.

@@ -97,6 +97,6 @@ After stopping, answer normally unless the user invokes fast-reading again.
 
 ## Boundaries
 
-This skill changes assistant response formatting only. It is not a browser extension, web UI, font file, font-rendering system, or CLI transformer.
+This skill changes assistant response formatting only. It provides no browser extension, web UI, font file, font-rendering system, or CLI transformer.
 
 Do not add modes, settings, percentages, runtime code, dependencies, or alternate algorithms. Use only the rule above.
